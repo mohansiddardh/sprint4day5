@@ -1,0 +1,229 @@
+[2026-06-13T15:15:51.826667] [INFO] Mock API server started on http://127.0.0.1:8089
+[2026-06-13T15:15:52.827175] [INFO] Running test_router_classification...
+[2026-06-13T15:15:54.831917] [INFO] Command: 'open calculator' | Domain: desktop | Conf: 0.90 | Status: success | Latency: 2004.43ms
+[2026-06-13T15:15:54.833566] [INFO] Command: 'play some jazz music' | Domain: media | Conf: 0.90 | Status: success | Latency: 1.52ms
+[2026-06-13T15:15:54.835454] [INFO] Command: 'move robot forward 10' | Domain: navigation | Conf: 1.00 | Status: success | Latency: 1.84ms
+[2026-06-13T15:15:54.836224] [INFO] Scenario 'Router Classification': SUCCESS (Duration: 2009.06ms)
+[2026-06-13T15:15:55.172589] [INFO] Scenario 'MQTT Simulation': SUCCESS (Duration: 336.34ms)
+[2026-06-13T15:15:55.172597] [INFO] Running test_api_endpoints...
+[2026-06-13T15:15:55.372309] [INFO] Command: 'play pause' | Domain: media | Conf: 0.90 | Status: success | Latency: 0.79ms
+[2026-06-13T15:15:55.373174] [INFO] Scenario 'Mock API Endpoints': SUCCESS (Duration: 200.57ms)
+[2026-06-13T15:15:55.373189] [INFO] Running test_load_50_parallel...
+[2026-06-13T15:15:55.376666] [INFO] Command: 'play pause 1' | Domain: media | Conf: 0.90 | Status: success | Latency: 2.57ms
+[2026-06-13T15:15:55.384657] [INFO] Command: 'move forward 10 2' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 10.08ms
+[2026-06-13T15:15:55.386049] [INFO] Command: 'turn right 90 3' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 10.96ms
+[2026-06-13T15:15:55.389146] [INFO] Command: 'move backward 5 9' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 4.43ms
+[2026-06-13T15:15:55.389451] [INFO] Command: 'volume up 8' | Domain: media | Conf: 0.80 | Status: success | Latency: 5.57ms
+[2026-06-13T15:15:55.390369] [INFO] Command: 'play pause 11' | Domain: media | Conf: 0.90 | Status: success | Latency: 2.81ms
+[2026-06-13T15:15:55.391489] [INFO] Command: 'move forward 10 12' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 3.79ms
+[2026-06-13T15:15:55.391921] [INFO] Command: 'turn right 90 13' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 2.74ms
+[2026-06-13T15:15:56.387650] [INFO] Command: 'chrome search 5' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 1011.42ms
+[2026-06-13T15:15:56.389216] [INFO] Command: 'notepad save 4' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 1013.72ms
+[2026-06-13T15:15:56.389788] [INFO] Command: 'volume up 18' | Domain: media | Conf: 0.80 | Status: success | Latency: 1.99ms
+[2026-06-13T15:15:56.391065] [INFO] Command: 'move backward 5 19' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 1.76ms
+[2026-06-13T15:15:56.391621] [INFO] Command: 'play pause 21' | Domain: media | Conf: 0.90 | Status: success | Latency: 0.51ms
+[2026-06-13T15:15:56.392089] [INFO] Command: 'move forward 10 22' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 0.44ms
+[2026-06-13T15:15:56.392477] [INFO] Command: 'turn right 90 23' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 0.37ms
+[2026-06-13T15:15:56.392753] [INFO] Command: 'notepad save 14' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 1003.27ms
+[2026-06-13T15:15:56.393668] [INFO] Command: 'chrome search 15' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 1003.23ms
+[2026-06-13T15:15:56.888573] [INFO] Command: 'youtube video 6' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 1511.16ms
+[2026-06-13T15:15:56.894646] [INFO] Command: 'youtube video 16' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 1503.11ms
+[2026-06-13T15:15:56.896061] [INFO] Command: 'volume up 28' | Domain: media | Conf: 0.80 | Status: success | Latency: 1.32ms
+[2026-06-13T15:15:56.896512] [INFO] Command: 'move backward 5 29' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 0.40ms
+[2026-06-13T15:15:57.377671] [INFO] Command: 'open calculator 0' | Domain: desktop | Conf: 0.90 | Status: success | Latency: 2003.98ms
+[2026-06-13T15:15:57.378890] [INFO] Command: 'play pause 31' | Domain: media | Conf: 0.90 | Status: success | Latency: 1.13ms
+[2026-06-13T15:15:57.379376] [INFO] Command: 'move forward 10 32' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 0.46ms
+[2026-06-13T15:15:57.379778] [INFO] Command: 'turn right 90 33' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 0.38ms
+[2026-06-13T15:15:57.393120] [INFO] Command: 'open calculator 10' | Domain: desktop | Conf: 0.90 | Status: success | Latency: 2005.66ms
+[2026-06-13T15:15:57.394608] [INFO] Command: 'notepad save 24' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 1002.10ms
+[2026-06-13T15:15:57.396756] [INFO] Command: 'chrome search 25' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 1003.93ms
+[2026-06-13T15:15:57.889633] [INFO] Command: 'outlook draft 7' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 2512.08ms
+[2026-06-13T15:15:57.891295] [INFO] Command: 'volume up 38' | Domain: media | Conf: 0.80 | Status: success | Latency: 1.25ms
+[2026-06-13T15:15:57.891943] [INFO] Command: 'move backward 5 39' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 0.62ms
+[2026-06-13T15:15:57.895498] [INFO] Command: 'outlook draft 17' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 2503.53ms
+[2026-06-13T15:15:57.897850] [INFO] Command: 'youtube video 26' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 1504.08ms
+[2026-06-13T15:15:57.898071] [INFO] Command: 'play pause 41' | Domain: media | Conf: 0.90 | Status: success | Latency: 2.47ms
+[2026-06-13T15:15:57.899220] [INFO] Command: 'move forward 10 42' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 1.31ms
+[2026-06-13T15:15:57.899959] [INFO] Command: 'turn right 90 43' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 1.85ms
+[2026-06-13T15:15:58.381017] [INFO] Command: 'notepad save 34' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 1001.18ms
+[2026-06-13T15:15:58.392316] [INFO] Command: 'open calculator 20' | Domain: desktop | Conf: 0.90 | Status: success | Latency: 2002.45ms
+[2026-06-13T15:15:58.394731] [INFO] Command: 'chrome search 35' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 1001.50ms
+[2026-06-13T15:15:58.396079] [INFO] Command: 'volume up 48' | Domain: media | Conf: 0.80 | Status: success | Latency: 1.29ms
+[2026-06-13T15:15:58.397521] [INFO] Command: 'move backward 5 49' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 1.39ms
+[2026-06-13T15:15:58.896911] [INFO] Command: 'youtube video 36' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 1502.24ms
+[2026-06-13T15:15:58.898909] [INFO] Command: 'open calculator 30' | Domain: desktop | Conf: 0.90 | Status: success | Latency: 2002.36ms
+[2026-06-13T15:15:58.901573] [INFO] Command: 'notepad save 44' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 1002.31ms
+[2026-06-13T15:15:58.902727] [INFO] Command: 'chrome search 45' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 1002.70ms
+[2026-06-13T15:15:59.393121] [INFO] Command: 'outlook draft 27' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 2504.42ms
+[2026-06-13T15:15:59.883462] [INFO] Command: 'youtube video 46' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 1502.25ms
+[2026-06-13T15:15:59.894053] [INFO] Command: 'open calculator 40' | Domain: desktop | Conf: 0.90 | Status: success | Latency: 2002.07ms
+[2026-06-13T15:15:59.900525] [INFO] Command: 'outlook draft 37' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 2503.68ms
+[2026-06-13T15:16:00.896659] [INFO] Command: 'outlook draft 47' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 2504.16ms
+[2026-06-13T15:16:00.898740] [INFO] Scenario 'Load Test (50 Parallel)': FAILED (Duration: 5525.55ms)
+[2026-06-13T15:16:00.898756] [INFO] Running test_stress_sequential (Continuous Command Sequences)...
+[2026-06-13T15:16:00.899447] [INFO] Command: 'play pause' | Domain: media | Conf: 0.90 | Status: success | Latency: 0.67ms
+[2026-06-13T15:16:01.903168] [INFO] Command: 'move forward 20' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 2.25ms
+[2026-06-13T15:16:02.907070] [INFO] Command: 'volume up' | Domain: media | Conf: 0.80 | Status: success | Latency: 1.04ms
+[2026-06-13T15:16:02.907529] [INFO] Command: 'move left 90' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 0.45ms
+[2026-06-13T15:16:02.907960] [INFO] Command: 'play pause' | Domain: media | Conf: 0.90 | Status: success | Latency: 0.43ms
+[2026-06-13T15:16:02.907997] [INFO] Scenario 'Stress Test (Sequential)': SUCCESS (Duration: 2009.24ms)
+[2026-06-13T15:16:03.028504] [INFO] Mock API server stopped
+[2026-06-13T15:18:32.334653] [INFO] Mock API server started on http://127.0.0.1:8089
+[2026-06-13T15:18:33.335163] [INFO] Running test_router_classification...
+[2026-06-13T15:18:33.336862] [INFO] Command: 'open calculator' | Domain: desktop | Conf: 0.90 | Status: success | Latency: 1.54ms
+[2026-06-13T15:18:33.337845] [INFO] Command: 'play some jazz music' | Domain: media | Conf: 0.90 | Status: success | Latency: 0.94ms
+[2026-06-13T15:18:33.339133] [INFO] Command: 'move robot forward 10' | Domain: navigation | Conf: 1.00 | Status: success | Latency: 1.24ms
+[2026-06-13T15:18:33.340087] [INFO] Scenario 'Router Classification': SUCCESS (Duration: 4.93ms)
+[2026-06-13T15:18:33.671618] [INFO] Scenario 'MQTT Simulation': SUCCESS (Duration: 331.50ms)
+[2026-06-13T15:18:33.671627] [INFO] Running test_api_endpoints...
+[2026-06-13T15:18:33.882253] [INFO] Command: 'play pause' | Domain: media | Conf: 0.90 | Status: success | Latency: 1.04ms
+[2026-06-13T15:18:33.883178] [INFO] Scenario 'Mock API Endpoints': SUCCESS (Duration: 211.54ms)
+[2026-06-13T15:18:33.883192] [INFO] Running test_load_50_parallel...
+[2026-06-13T15:18:33.885843] [INFO] Command: 'open calculator 0' | Domain: desktop | Conf: 0.90 | Status: success | Latency: 2.00ms
+[2026-06-13T15:18:33.888909] [INFO] Command: 'move forward 10 2' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 4.07ms
+[2026-06-13T15:18:33.889228] [INFO] Command: 'play pause 1' | Domain: media | Conf: 0.90 | Status: success | Latency: 4.91ms
+[2026-06-13T15:18:33.895518] [INFO] Command: 'turn right 90 3' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 10.26ms
+[2026-06-13T15:18:33.896289] [INFO] Command: 'chrome search 5' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 9.28ms
+[2026-06-13T15:18:33.898698] [INFO] Command: 'notepad save 4' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 12.81ms
+[2026-06-13T15:18:33.900289] [INFO] Command: 'outlook draft 7' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 11.30ms
+[2026-06-13T15:18:33.901143] [INFO] Command: 'move backward 5 9' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 5.15ms
+[2026-06-13T15:18:33.901294] [INFO] Command: 'turn right 90 13' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 3.98ms
+[2026-06-13T15:18:33.901416] [INFO] Command: 'youtube video 6' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 13.81ms
+[2026-06-13T15:18:33.903081] [INFO] Command: 'move forward 10 12' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 6.13ms
+[2026-06-13T15:18:33.903297] [INFO] Command: 'open calculator 10' | Domain: desktop | Conf: 0.90 | Status: success | Latency: 7.74ms
+[2026-06-13T15:18:33.903642] [INFO] Command: 'play pause 11' | Domain: media | Conf: 0.90 | Status: success | Latency: 6.63ms
+[2026-06-13T15:18:33.904116] [INFO] Command: 'volume up 8' | Domain: media | Conf: 0.80 | Status: success | Latency: 7.00ms
+[2026-06-13T15:18:33.904476] [INFO] Command: 'volume up 18' | Domain: media | Conf: 0.80 | Status: success | Latency: 3.14ms
+[2026-06-13T15:18:33.904777] [INFO] Command: 'youtube video 16' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 4.38ms
+[2026-06-13T15:18:33.905524] [INFO] Command: 'move backward 5 19' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 4.07ms
+[2026-06-13T15:18:33.905857] [INFO] Command: 'notepad save 14' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 7.45ms
+[2026-06-13T15:18:33.906287] [INFO] Command: 'outlook draft 17' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 5.11ms
+[2026-06-13T15:18:33.907731] [INFO] Command: 'chrome search 15' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 6.17ms
+[2026-06-13T15:18:33.908430] [INFO] Command: 'open calculator 20' | Domain: desktop | Conf: 0.90 | Status: success | Latency: 5.32ms
+[2026-06-13T15:18:33.908890] [INFO] Command: 'turn right 90 23' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 4.73ms
+[2026-06-13T15:18:33.909226] [INFO] Command: 'youtube video 26' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 3.68ms
+[2026-06-13T15:18:33.909637] [INFO] Command: 'play pause 21' | Domain: media | Conf: 0.90 | Status: success | Latency: 6.31ms
+[2026-06-13T15:18:33.909897] [INFO] Command: 'chrome search 25' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 5.09ms
+[2026-06-13T15:18:33.910142] [INFO] Command: 'move forward 10 22' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 6.46ms
+[2026-06-13T15:18:33.911094] [INFO] Command: 'volume up 28' | Domain: media | Conf: 0.80 | Status: success | Latency: 4.78ms
+[2026-06-13T15:18:33.911648] [INFO] Command: 'notepad save 24' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 7.14ms
+[2026-06-13T15:18:33.912044] [INFO] Command: 'move backward 5 29' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 4.23ms
+[2026-06-13T15:18:33.912509] [INFO] Command: 'outlook draft 27' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 6.61ms
+[2026-06-13T15:18:33.912764] [INFO] Command: 'move forward 10 32' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 3.51ms
+[2026-06-13T15:18:33.913313] [INFO] Command: 'play pause 31' | Domain: media | Conf: 0.90 | Status: success | Latency: 4.38ms
+[2026-06-13T15:18:33.913707] [INFO] Command: 'chrome search 35' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 3.54ms
+[2026-06-13T15:18:33.915100] [INFO] Command: 'turn right 90 33' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 5.41ms
+[2026-06-13T15:18:33.915488] [INFO] Command: 'open calculator 30' | Domain: desktop | Conf: 0.90 | Status: success | Latency: 7.01ms
+[2026-06-13T15:18:33.916151] [INFO] Command: 'move backward 5 39' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 3.60ms
+[2026-06-13T15:18:33.916840] [INFO] Command: 'move forward 10 42' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 3.11ms
+[2026-06-13T15:18:33.917403] [INFO] Command: 'play pause 41' | Domain: media | Conf: 0.90 | Status: success | Latency: 4.07ms
+[2026-06-13T15:18:33.917611] [INFO] Command: 'youtube video 36' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 6.48ms
+[2026-06-13T15:18:33.918052] [INFO] Command: 'outlook draft 37' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 6.36ms
+[2026-06-13T15:18:33.918520] [INFO] Command: 'volume up 38' | Domain: media | Conf: 0.80 | Status: success | Latency: 6.45ms
+[2026-06-13T15:18:33.918852] [INFO] Command: 'turn right 90 43' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 3.70ms
+[2026-06-13T15:18:33.919214] [INFO] Command: 'notepad save 34' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 9.29ms
+[2026-06-13T15:18:33.919614] [INFO] Command: 'open calculator 40' | Domain: desktop | Conf: 0.90 | Status: success | Latency: 6.83ms
+[2026-06-13T15:18:33.919796] [INFO] Command: 'notepad save 44' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 4.26ms
+[2026-06-13T15:18:33.920266] [INFO] Command: 'outlook draft 47' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 2.83ms
+[2026-06-13T15:18:33.921173] [INFO] Command: 'chrome search 45' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 4.99ms
+[2026-06-13T15:18:33.921571] [INFO] Command: 'youtube video 46' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 4.70ms
+[2026-06-13T15:18:33.921800] [INFO] Command: 'volume up 48' | Domain: media | Conf: 0.80 | Status: success | Latency: 4.16ms
+[2026-06-13T15:18:33.922425] [INFO] Command: 'move backward 5 49' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 4.34ms
+[2026-06-13T15:18:33.923346] [INFO] Scenario 'Load Test (50 Parallel)': SUCCESS (Duration: 40.15ms)
+[2026-06-13T15:18:33.923360] [INFO] Running test_stress_sequential (Continuous Command Sequences)...
+[2026-06-13T15:18:33.924074] [INFO] Command: 'play pause' | Domain: media | Conf: 0.90 | Status: success | Latency: 0.70ms
+[2026-06-13T15:18:34.926328] [INFO] Command: 'move forward 20' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 1.35ms
+[2026-06-13T15:18:35.930312] [INFO] Command: 'volume up' | Domain: media | Conf: 0.80 | Status: success | Latency: 1.42ms
+[2026-06-13T15:18:35.931149] [INFO] Command: 'move left 90' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 0.83ms
+[2026-06-13T15:18:35.931791] [INFO] Command: 'play pause' | Domain: media | Conf: 0.90 | Status: success | Latency: 0.63ms
+[2026-06-13T15:18:35.931820] [INFO] Scenario 'Stress Test (Sequential)': SUCCESS (Duration: 2008.46ms)
+[2026-06-13T15:18:36.428529] [INFO] Mock API server stopped
+[2026-06-13T16:09:48.236075] [INFO] Mock API server started on http://127.0.0.1:8089
+[2026-06-13T16:09:49.236399] [INFO] Running test_router_classification...
+[2026-06-13T16:09:49.238025] [INFO] Command: 'open calculator' | Domain: desktop | Conf: 0.90 | Status: success | Latency: 1.53ms
+[2026-06-13T16:09:49.239020] [INFO] Command: 'play some jazz music' | Domain: media | Conf: 0.90 | Status: success | Latency: 0.93ms
+[2026-06-13T16:09:49.239408] [INFO] Command: 'move robot forward 10' | Domain: navigation | Conf: 1.00 | Status: success | Latency: 0.36ms
+[2026-06-13T16:09:49.239972] [INFO] Scenario 'Router Classification': SUCCESS (Duration: 3.58ms)
+[2026-06-13T16:09:49.572912] [INFO] Scenario 'MQTT Simulation': SUCCESS (Duration: 332.91ms)
+[2026-06-13T16:09:49.572920] [INFO] Running test_api_endpoints...
+[2026-06-13T16:09:49.742638] [INFO] Command: 'play pause' | Domain: media | Conf: 0.90 | Status: success | Latency: 1.22ms
+[2026-06-13T16:09:49.744053] [INFO] Scenario 'Mock API Endpoints': SUCCESS (Duration: 171.12ms)
+[2026-06-13T16:09:49.744075] [INFO] Running test_load_50_parallel...
+[2026-06-13T16:09:49.746470] [INFO] Command: 'open calculator 0' | Domain: desktop | Conf: 0.90 | Status: success | Latency: 1.74ms
+[2026-06-13T16:09:49.756224] [INFO] Command: 'play pause 1' | Domain: media | Conf: 0.90 | Status: success | Latency: 10.84ms
+[2026-06-13T16:09:49.756667] [INFO] Command: 'youtube video 6' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 8.91ms
+[2026-06-13T16:09:49.757672] [INFO] Command: 'move forward 10 2' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 11.65ms
+[2026-06-13T16:09:49.758618] [INFO] Command: 'turn right 90 3' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 12.09ms
+[2026-06-13T16:09:49.759580] [INFO] Command: 'chrome search 5' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 12.35ms
+[2026-06-13T16:09:49.759746] [INFO] Command: 'outlook draft 7' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 11.13ms
+[2026-06-13T16:09:49.763195] [INFO] Command: 'volume up 8' | Domain: media | Conf: 0.80 | Status: success | Latency: 7.35ms
+[2026-06-13T16:09:49.763504] [INFO] Command: 'open calculator 10' | Domain: desktop | Conf: 0.90 | Status: success | Latency: 5.67ms
+[2026-06-13T16:09:49.764111] [INFO] Command: 'notepad save 4' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 15.84ms
+[2026-06-13T16:09:49.766199] [INFO] Command: 'play pause 11' | Domain: media | Conf: 0.90 | Status: success | Latency: 8.46ms
+[2026-06-13T16:09:49.766412] [INFO] Command: 'outlook draft 17' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 3.16ms
+[2026-06-13T16:09:49.766687] [INFO] Command: 'move backward 5 9' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 8.79ms
+[2026-06-13T16:09:49.767283] [INFO] Command: 'turn right 90 13' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 8.05ms
+[2026-06-13T16:09:49.767443] [INFO] Command: 'youtube video 16' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 5.34ms
+[2026-06-13T16:09:49.767625] [INFO] Command: 'notepad save 14' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 8.00ms
+[2026-06-13T16:09:49.767824] [INFO] Command: 'move forward 10 12' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 8.67ms
+[2026-06-13T16:09:49.768406] [INFO] Command: 'volume up 18' | Domain: media | Conf: 0.80 | Status: success | Latency: 4.85ms
+[2026-06-13T16:09:49.768646] [INFO] Command: 'move backward 5 19' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 4.43ms
+[2026-06-13T16:09:49.768949] [INFO] Command: 'chrome search 15' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 6.57ms
+[2026-06-13T16:09:49.771230] [INFO] Command: 'move forward 10 22' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 4.49ms
+[2026-06-13T16:09:49.771469] [INFO] Command: 'youtube video 26' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 3.60ms
+[2026-06-13T16:09:49.771695] [INFO] Command: 'open calculator 20' | Domain: desktop | Conf: 0.90 | Status: success | Latency: 5.46ms
+[2026-06-13T16:09:49.772028] [INFO] Command: 'notepad save 24' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 4.55ms
+[2026-06-13T16:09:49.772325] [INFO] Command: 'outlook draft 27' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 3.88ms
+[2026-06-13T16:09:49.772474] [INFO] Command: 'play pause 21' | Domain: media | Conf: 0.90 | Status: success | Latency: 6.03ms
+[2026-06-13T16:09:49.772726] [INFO] Command: 'move backward 5 29' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 3.74ms
+[2026-06-13T16:09:49.772947] [INFO] Command: 'chrome search 25' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 5.28ms
+[2026-06-13T16:09:49.773118] [INFO] Command: 'volume up 28' | Domain: media | Conf: 0.80 | Status: success | Latency: 4.42ms
+[2026-06-13T16:09:49.774850] [INFO] Command: 'turn right 90 23' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 7.51ms
+[2026-06-13T16:09:49.775610] [INFO] Command: 'move forward 10 32' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 3.88ms
+[2026-06-13T16:09:49.775731] [INFO] Command: 'youtube video 36' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 2.97ms
+[2026-06-13T16:09:49.776062] [INFO] Command: 'play pause 31' | Domain: media | Conf: 0.90 | Status: success | Latency: 4.56ms
+[2026-06-13T16:09:49.776216] [INFO] Command: 'turn right 90 33' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 4.14ms
+[2026-06-13T16:09:49.776357] [INFO] Command: 'volume up 38' | Domain: media | Conf: 0.80 | Status: success | Latency: 3.21ms
+[2026-06-13T16:09:49.777457] [INFO] Command: 'outlook draft 37' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 4.47ms
+[2026-06-13T16:09:49.777653] [INFO] Command: 'open calculator 30' | Domain: desktop | Conf: 0.90 | Status: success | Latency: 6.38ms
+[2026-06-13T16:09:49.778263] [INFO] Command: 'chrome search 35' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 5.73ms
+[2026-06-13T16:09:49.779121] [INFO] Command: 'notepad save 34' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 6.76ms
+[2026-06-13T16:09:49.780076] [INFO] Command: 'move backward 5 39' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 5.16ms
+[2026-06-13T16:09:49.780428] [INFO] Command: 'open calculator 40' | Domain: desktop | Conf: 0.90 | Status: success | Latency: 4.78ms
+[2026-06-13T16:09:49.781030] [INFO] Command: 'turn right 90 43' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 4.78ms
+[2026-06-13T16:09:49.781229] [INFO] Command: 'play pause 41' | Domain: media | Conf: 0.90 | Status: success | Latency: 5.47ms
+[2026-06-13T16:09:49.781411] [INFO] Command: 'move forward 10 42' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 5.32ms
+[2026-06-13T16:09:49.781805] [INFO] Command: 'chrome search 45' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 4.29ms
+[2026-06-13T16:09:49.781987] [INFO] Command: 'youtube video 46' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 4.28ms
+[2026-06-13T16:09:49.782375] [INFO] Command: 'outlook draft 47' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 4.05ms
+[2026-06-13T16:09:49.782592] [INFO] Command: 'volume up 48' | Domain: media | Conf: 0.80 | Status: success | Latency: 3.42ms
+[2026-06-13T16:09:49.782702] [INFO] Command: 'notepad save 44' | Domain: desktop | Conf: 0.80 | Status: success | Latency: 6.32ms
+[2026-06-13T16:09:49.782985] [INFO] Command: 'move backward 5 49' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 2.84ms
+[2026-06-13T16:09:49.784095] [INFO] Scenario 'Load Test (50 Parallel)': SUCCESS (Duration: 40.01ms)
+[2026-06-13T16:09:49.784123] [INFO] Running test_stress_sequential (Continuous Command Sequences)...
+[2026-06-13T16:09:49.785138] [INFO] Command: 'play pause' | Domain: media | Conf: 0.90 | Status: success | Latency: 0.98ms
+[2026-06-13T16:09:50.786552] [INFO] Command: 'move forward 20' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 0.78ms
+[2026-06-13T16:09:51.789698] [INFO] Command: 'volume up' | Domain: media | Conf: 0.80 | Status: success | Latency: 0.83ms
+[2026-06-13T16:09:51.790358] [INFO] Command: 'move left 90' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 0.65ms
+[2026-06-13T16:09:51.790927] [INFO] Command: 'play pause' | Domain: media | Conf: 0.90 | Status: success | Latency: 0.56ms
+[2026-06-13T16:09:51.790969] [INFO] Scenario 'Stress Test (Sequential)': SUCCESS (Duration: 2006.84ms)
+[2026-06-13T16:09:52.291648] [INFO] Mock API server stopped
+[2026-06-13T16:10:08.447826] [INFO] ▶ Starting BCI feed processing: 34 signals, simulation=True
+[2026-06-13T16:10:08.448872] [INFO] Command: 'pause' | Domain: media | Conf: 0.80 | Status: success | Latency: 0.93ms
+[2026-06-13T16:22:48.255430] [INFO] ▶ Starting BCI feed processing: 34 signals, simulation=False
+[2026-06-13T16:22:48.358968] [INFO] Command: 'pause' | Domain: media | Conf: 0.80 | Status: success | Latency: 103.37ms
+[2026-06-13T16:22:58.452981] [INFO] Command: 'open calculator' | Domain: desktop | Conf: 0.90 | Status: success | Latency: 10093.72ms
+[2026-06-13T16:22:58.556190] [INFO] Command: 'pause' | Domain: media | Conf: 0.80 | Status: success | Latency: 103.06ms
+[2026-06-13T16:22:58.557662] [INFO] Command: 'move forward 10' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 1.20ms
+[2026-06-13T16:22:58.558098] [INFO] Command: 'turn left 45' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 0.39ms
+[2026-06-13T16:22:58.659920] [INFO] Command: 'pause' | Domain: media | Conf: 0.80 | Status: success | Latency: 101.77ms
+[2026-06-13T16:22:58.661071] [INFO] Command: 'turn right 45' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 1.02ms
+[2026-06-13T16:22:58.763998] [INFO] Command: 'pause' | Domain: media | Conf: 0.80 | Status: success | Latency: 102.84ms
+[2026-06-13T16:22:58.765926] [INFO] Command: 'move forward 10' | Domain: navigation | Conf: 0.90 | Status: success | Latency: 1.67ms
+[2026-06-13T16:22:58.868330] [INFO] Command: 'pause' | Domain: media | Conf: 0.80 | Status: success | Latency: 102.20ms
+[2026-06-13T16:23:06.839282] [INFO] Command: 'open explorer' | Domain: desktop | Conf: 0.90 | Status: success | Latency: 7970.77ms
+[2026-06-13T16:23:06.943717] [INFO] Command: 'pause' | Domain: media | Conf: 0.80 | Status: success | Latency: 104.05ms
+[2026-06-13T16:23:50.170492] [INFO] Command: 'open chrome' | Domain: desktop | Conf: 0.90 | Status: success | Latency: 43226.48ms
+[2026-06-13T16:23:50.274146] [INFO] Command: 'pause' | Domain: media | Conf: 0.80 | Status: success | Latency: 103.44ms
+[2026-06-13T16:25:12.241202] [INFO] Command: 'open youtube' | Domain: desktop | Conf: 0.90 | Status: success | Latency: 81966.46ms
+[2026-06-13T16:25:12.349327] [INFO] Command: 'pause' | Domain: media | Conf: 0.80 | Status: success | Latency: 107.60ms

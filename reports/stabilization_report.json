@@ -1,0 +1,66 @@
+{
+    "timestamp": "2026-06-13T16:09:52.291670",
+    "summary": {
+        "total_tests": 5,
+        "passed": 5,
+        "failed": 0
+    },
+    "results": [
+        {
+            "test_case": "Router Classification",
+            "status": "SUCCESS",
+            "duration_ms": "3.58",
+            "message": "Router classification test: 4/4 passes.",
+            "details": [
+                "Pass: Command 'open calculator' classified correct to domain 'desktop'",
+                "Pass: Command 'play some jazz music' classified correct to domain 'media'",
+                "Pass: Command 'move robot forward 10' classified correct to domain 'navigation'",
+                "Pass: Command 'what is the weather today' classified correct to domain 'unknown'"
+            ]
+        },
+        {
+            "test_case": "MQTT Simulation",
+            "status": "SUCCESS",
+            "duration_ms": "332.91",
+            "message": "MQTT Simulated Connection lifecycle completed successfully.",
+            "details": [
+                "Passed connection, subscribe, publish, and disconnect mock verification."
+            ]
+        },
+        {
+            "test_case": "Mock API Endpoints",
+            "status": "SUCCESS",
+            "duration_ms": "171.12",
+            "message": "API endpoints test passed.",
+            "details": [
+                "GET /health responded correctly with 200 OK and expected JSON schema.",
+                "POST /route successfully routed command 'play pause'."
+            ]
+        },
+        {
+            "test_case": "Load Test (50 Parallel)",
+            "status": "SUCCESS",
+            "duration_ms": "40.01",
+            "message": "Load Test completed. Avg Latency: 6.14ms (Pass limit: <35ms)",
+            "details": [
+                "Total parallel commands dispatched: 50",
+                "Success: 50, Cooldown blocked: 0, Failed/Rejected: 0",
+                "Total test execution time: 39.87ms",
+                "Average command routing latency: 6.14ms"
+            ]
+        },
+        {
+            "test_case": "Stress Test (Sequential)",
+            "status": "SUCCESS",
+            "duration_ms": "2006.84",
+            "message": "Stress sequential test sequence completed.",
+            "details": [
+                "Seq 0 ('play pause') status: success (Expected: success)",
+                "Seq 1 ('play pause') status: cooldown (Expected: cooldown)",
+                "Seq 2 ('move forward 20') status: success (Expected: success)",
+                "Seq 3 ('what is this unknown command string') status: failed containing rejected (Expected: failed due to rejected)",
+                "Seq 4 Chained ('volume up; move left 90; play pause') completed with status: success"
+            ]
+        }
+    ]
+}

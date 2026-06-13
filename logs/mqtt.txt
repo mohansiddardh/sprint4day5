@@ -1,0 +1,21 @@
+[2026-06-13T15:15:54.836234] [INFO] Running test_mqtt_simulation Connection Lifecycle...
+[2026-06-13T15:15:54.870799] [INFO] MQTT Connect request sent to localhost:1883
+[2026-06-13T15:15:54.971295] [INFO] MQTT Connection successful. Code 0
+[2026-06-13T15:15:54.971367] [INFO] MQTT Subscribed to synaptimesh/bci/signals
+[2026-06-13T15:15:55.071693] [INFO] MQTT Message published to synaptimesh/telemetry
+[2026-06-13T15:15:55.172471] [INFO] MQTT Disconnect request sent.
+[2026-06-13T15:15:55.172535] [INFO] MQTT Disconnection successful.
+[2026-06-13T15:18:33.340097] [INFO] Running test_mqtt_simulation Connection Lifecycle...
+[2026-06-13T15:18:33.369500] [INFO] MQTT Connect request sent to localhost:1883
+[2026-06-13T15:18:33.469937] [INFO] MQTT Connection successful. Code 0
+[2026-06-13T15:18:33.469995] [INFO] MQTT Subscribed to synaptimesh/bci/signals
+[2026-06-13T15:18:33.570790] [INFO] MQTT Message published to synaptimesh/telemetry
+[2026-06-13T15:18:33.671511] [INFO] MQTT Disconnect request sent.
+[2026-06-13T15:18:33.671566] [INFO] MQTT Disconnection successful.
+[2026-06-13T16:09:49.239983] [INFO] Running test_mqtt_simulation Connection Lifecycle...
+[2026-06-13T16:09:49.271634] [INFO] MQTT Connect request sent to localhost:1883
+[2026-06-13T16:09:49.372064] [INFO] MQTT Connection successful. Code 0
+[2026-06-13T16:09:49.372109] [INFO] MQTT Subscribed to synaptimesh/bci/signals
+[2026-06-13T16:09:49.472410] [INFO] MQTT Message published to synaptimesh/telemetry
+[2026-06-13T16:09:49.572791] [INFO] MQTT Disconnect request sent.
+[2026-06-13T16:09:49.572856] [INFO] MQTT Disconnection successful.

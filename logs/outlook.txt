@@ -1,0 +1,3 @@
+[2026-06-13T16:29:27.710641] [ERROR] Outlook Draft Creator error: pywin32 library is not installed.
+[2026-06-13T17:10:30.670274] [ERROR] Outlook Draft Creator error: pywin32 library is not installed.
+[2026-06-13T17:13:57.358848] [ERROR] Outlook Draft Creator error: pywin32 library is not installed.

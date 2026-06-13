@@ -1,0 +1,16 @@
+[2026-06-13T15:16:01.400332] [WARNING] Duplicate command 'play pause' blocked by cooldown (1.5s)
+[2026-06-13T15:18:34.424262] [WARNING] Duplicate command 'play pause' blocked by cooldown (1.5s)
+[2026-06-13T16:09:50.285533] [WARNING] Duplicate command 'play pause' blocked by cooldown (1.5s)
+[2026-06-13T16:22:48.359153] [WARNING] Duplicate command 'pause' blocked by cooldown (1.5s)
+[2026-06-13T16:22:48.359205] [WARNING] Duplicate command 'pause' blocked by cooldown (1.5s)
+[2026-06-13T16:22:58.556346] [WARNING] Duplicate command 'pause' blocked by cooldown (1.5s)
+[2026-06-13T16:22:58.556415] [WARNING] Duplicate command 'pause' blocked by cooldown (1.5s)
+[2026-06-13T16:22:58.764185] [WARNING] Duplicate command 'pause' blocked by cooldown (1.5s)
+[2026-06-13T16:23:06.943912] [WARNING] Duplicate command 'pause' blocked by cooldown (1.5s)
+[2026-06-13T16:23:50.274555] [WARNING] Duplicate command 'pause' blocked by cooldown (1.5s)
+[2026-06-13T16:29:27.710637] [ERROR] Outlook Draft Creator error: pywin32 library is not installed.
+[2026-06-13T16:29:27.710641] [OUTLOOK] Outlook Draft Creator error: pywin32 library is not installed.
+[2026-06-13T17:10:30.670254] [ERROR] Outlook Draft Creator error: pywin32 library is not installed.
+[2026-06-13T17:10:30.670274] [OUTLOOK] Outlook Draft Creator error: pywin32 library is not installed.
+[2026-06-13T17:13:57.358839] [ERROR] Outlook Draft Creator error: pywin32 library is not installed.
+[2026-06-13T17:13:57.358848] [OUTLOOK] Outlook Draft Creator error: pywin32 library is not installed.

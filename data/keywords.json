@@ -1,0 +1,45 @@
+{
+  "desktop": [
+    "calculator",
+    "notepad",
+    "calendar",
+    "vs code",
+    "explorer",
+    "outlook",
+    "chrome",
+    "youtube",
+    "desktop",
+    "run automation",
+    "open",
+    "lift",
+    "drop"
+  ],
+  "media": [
+    "play",
+    "pause",
+    "stop",
+    "volume",
+    "mute",
+    "unmute",
+    "song",
+    "music",
+    "video",
+    "media",
+    "audio",
+    "neutral"
+  ],
+  "navigation": [
+    "forward",
+    "backward",
+    "left",
+    "right",
+    "move",
+    "go to",
+    "navigate",
+    "robot",
+    "turn",
+    "direction",
+    "push",
+    "pull"
+  ]
+}

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SynaptiMesh Calendar Mock</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0F172A;
+            color: #F8FAFC;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+        }
+        header {
+            background-color: #1E293B;
+            padding: 15px 30px;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid #334155;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 20px;
+            color: #3B82F6;
+            font-weight: 600;
+        }
+        .container {
+            display: flex;
+            flex: 1;
+            overflow: hidden;
+        }
+        .sidebar {
+            width: 300px;
+            background-color: #1E293B;
+            padding: 20px;
+            border-right: 1px solid #334155;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .main-content {
+            flex: 1;
+            padding: 30px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .form-card {
+            background-color: #1E293B;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            padding: 25px;
+            max-width: 500px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        label {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #94A3B8;
+        }
+        input, textarea {
+            background-color: #0F172A;
+            border: 1px solid #475569;
+            color: #F8FAFC;
+            padding: 10px;
+            border-radius: 5px;
+            font-size: 14px;
+            font-family: inherit;
+        }
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #3B82F6;
+            box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+        }
+        .btn-save {
+            background-color: #3B82F6;
+            color: #FFFFFF;
+            border: none;
+            padding: 10px 20px;
+            font-size: 14px;
+            font-weight: 600;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        .btn-save:hover {
+            background-color: #2563EB;
+        }
+        .events-list {
+            background-color: #1E293B;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            padding: 20px;
+            flex: 1;
+        }
+        .event-item {
+            background-color: #0F172A;
+            border-left: 4px solid #3B82F6;
+            padding: 10px 15px;
+            border-radius: 0 5px 5px 0;
+            margin-bottom: 10px;
+        }
+        .event-title {
+            font-weight: bold;
+            color: #F8FAFC;
+        }
+        .event-meta {
+            font-size: 12px;
+            color: #94A3B8;
+            margin-top: 5px;
+        }
+        .save-indicator {
+            background-color: #10B981;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            font-size: 14px;
+            text-align: center;
+            display: none;
+            animation: fadeout 3s forwards;
+        }
+        @keyframes fadeout {
+            0% { opacity: 1; }
+            70% { opacity: 1; }
+            100% { opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>📅 SynaptiMesh Calendar Mock</h1>
+    </header>
+    <div class="container">
+        <div class="main-content">
+            <div id="save-msg" class="save-indicator">✓ Event Saved Successfully! (Ctrl+S pressed)</div>
+            <div class="form-card">
+                <h2 style="margin-top: 0; font-size: 18px; border-bottom: 1px solid #334155; padding-bottom: 10px;">Create Google Calendar Event</h2>
+                <form id="calendar-form" onsubmit="event.preventDefault(); saveEvent();">
+                    <div class="form-group">
+                        <label for="event-title">Event Title</label>
+                        <input type="text" id="event-title" name="title" required placeholder="e.g., Sync Meeting">
+                    </div>
+                    <div class="form-group">
+                        <label for="event-date">Date</label>
+                        <input type="text" id="event-date" name="date" required placeholder="YYYY-MM-DD">
+                    </div>
+                    <div class="form-group">
+                        <label for="event-time">Time</label>
+                        <input type="text" id="event-time" name="time" required placeholder="HH:MM">
+                    </div>
+                    <div class="form-group">
+                        <label for="event-desc">Description</label>
+                        <textarea id="event-desc" name="desc" rows="3" placeholder="Optional details..."></textarea>
+                    </div>
+                    <button type="button" class="btn-save" onclick="saveEvent()">Save Event (Ctrl+S)</button>
+                </form>
+            </div>
+        </div>
+        <div class="sidebar">
+            <h3 style="margin-top: 0; font-size: 16px; border-bottom: 1px solid #334155; padding-bottom: 10px;">Saved Events</h3>
+            <div id="events-container" class="events-list">
+                <div style="color: #94A3B8; font-size: 13px; text-align: center; margin-top: 20px;">No events scheduled.</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const events = [];
+
+        function saveEvent() {
+            const title = document.getElementById('event-title').value;
+            const date = document.getElementById('event-date').value;
+            const time = document.getElementById('event-time').value;
+            const desc = document.getElementById('event-desc').value;
+
+            if (!title || !date || !time) {
+                alert("Please fill in Event Title, Date, and Time.");
+                return;
+            }
+
+            events.push({ title, date, time, desc });
+            updateEventsList();
+            showSaveIndicator();
+            clearForm();
+        }
+
+        function clearForm() {
+            document.getElementById('event-title').value = '';
+            document.getElementById('event-date').value = '';
+            document.getElementById('event-time').value = '';
+            document.getElementById('event-desc').value = '';
+        }
+
+        function updateEventsList() {
+            const container = document.getElementById('events-container');
+            if (events.length === 0) {
+                container.innerHTML = '<div style="color: #94A3B8; font-size: 13px; text-align: center; margin-top: 20px;">No events scheduled.</div>';
+                return;
+            }
+
+            container.innerHTML = '';
+            events.forEach(ev => {
+                const item = document.createElement('div');
+                item.className = 'event-item';
+                item.innerHTML = `
+                    <div class="event-title">${ev.title}</div>
+                    <div class="event-meta">📅 ${ev.date} @ 🕒 ${ev.time}</div>
+                    ${ev.desc ? `<div style="font-size: 12px; margin-top: 5px; color: #CBD5E1;">${ev.desc}</div>` : ''}
+                `;
+                container.appendChild(item);
+            });
+        }
+
+        function showSaveIndicator() {
+            const msg = document.getElementById('save-msg');
+            // Reset animation
+            msg.style.display = 'none';
+            void msg.offsetWidth; // Trigger reflow
+            msg.style.display = 'block';
+        }
+
+        // Intercept Ctrl+S
+        document.addEventListener('keydown', function(e) {
+            if ((e.ctrlKey || e.metaKey) && e.key === 's') {
+                e.preventDefault();
+                saveEvent();
+            }
+        });
+    </script>
+</body>
+</html>

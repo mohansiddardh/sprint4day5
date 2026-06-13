@@ -1,0 +1,306 @@
+[2026-06-13T15:15:52.829653] [INFO] Dispatching command payload to 'desktop' handler. Session: 2f8c1010-bc85-4b1e-8e76-0fdd4cab2d24
+[2026-06-13T15:15:54.833521] [INFO] Dispatching command payload to 'media' handler. Session: c1a24deb-07ed-4519-b720-05d813be41f9
+[2026-06-13T15:15:54.833549] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T15:15:54.835394] [INFO] Dispatching command payload to 'navigation' handler. Session: fdf7b20e-9140-45f9-894b-c09985cf185e
+[2026-06-13T15:15:54.835444] [INFO] Move forward 10.0 units (dx=10.00, dy=0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:15:55.372282] [INFO] Dispatching command payload to 'media' handler. Session: bc042afe-02c1-4120-b55f-02dbb61d2fda
+[2026-06-13T15:15:55.372300] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T15:15:55.375604] [INFO] Dispatching command payload to 'desktop' handler. Session: 429b774e-9bcc-4eb6-8571-a20e1bd172c3
+[2026-06-13T15:15:55.376638] [INFO] Dispatching command payload to 'media' handler. Session: f861a8f9-5887-4efd-8861-c145c6c64bdc
+[2026-06-13T15:15:55.376655] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T15:15:55.384565] [INFO] Dispatching command payload to 'navigation' handler. Session: 7075f409-7315-46eb-abda-0b6456488f84
+[2026-06-13T15:15:55.384641] [INFO] Move forward 10.0 units (dx=10.00, dy=0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:15:55.385712] [INFO] Dispatching command payload to 'desktop' handler. Session: 9ee3ac12-3ab8-4518-bcb2-ec19eb052561
+[2026-06-13T15:15:55.385990] [INFO] Dispatching command payload to 'navigation' handler. Session: af9e9bbb-68a1-4920-b9a5-c765f2be3f63
+[2026-06-13T15:15:55.386035] [INFO] Turn right by 90.0 degrees | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:15:55.386409] [INFO] Dispatching command payload to 'desktop' handler. Session: 5bfe1267-e312-4f37-85c5-d444ef483244
+[2026-06-13T15:15:55.386793] [INFO] Dispatching command payload to 'desktop' handler. Session: 520c40dc-85bf-45a6-b918-a16ae0262861
+[2026-06-13T15:15:55.386958] [INFO] Dispatching command payload to 'desktop' handler. Session: 9c05c6dd-a617-44fe-a198-8530f574cbcf
+[2026-06-13T15:15:55.389095] [INFO] Dispatching command payload to 'navigation' handler. Session: c0b84d0e-4408-481d-9388-1f340dbabf1e
+[2026-06-13T15:15:55.389139] [INFO] Move backward 5.0 units (dx=-5.00, dy=-0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:15:55.389433] [INFO] Dispatching command payload to 'media' handler. Session: 8ca3b60d-357d-43b9-8c10-7082fabf6aaa
+[2026-06-13T15:15:55.389444] [INFO] Media action successful: Press volume up key 5 times
+[2026-06-13T15:15:55.390335] [INFO] Dispatching command payload to 'media' handler. Session: 28fc3d8e-fcbb-4490-b688-3dbb90b411e3
+[2026-06-13T15:15:55.390356] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T15:15:55.391200] [INFO] Dispatching command payload to 'desktop' handler. Session: 5ae6ff3b-c27b-4951-b361-b48994b3cdb8
+[2026-06-13T15:15:55.391452] [INFO] Dispatching command payload to 'navigation' handler. Session: 9310f353-55e0-41af-beae-f25f08e43738
+[2026-06-13T15:15:55.391482] [INFO] Move forward 10.0 units (dx=10.00, dy=0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:15:55.391655] [INFO] Dispatching command payload to 'desktop' handler. Session: 40f2027d-1912-4e80-b78f-feec899570dd
+[2026-06-13T15:15:55.391803] [INFO] Dispatching command payload to 'navigation' handler. Session: e6b7f728-84b1-48b4-9e73-124bf6c41351
+[2026-06-13T15:15:55.391914] [INFO] Turn right by 90.0 degrees | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:15:55.392825] [INFO] Dispatching command payload to 'desktop' handler. Session: b5d780ad-67c7-4f8d-9a27-154decb69d93
+[2026-06-13T15:15:55.392889] [INFO] Dispatching command payload to 'desktop' handler. Session: 137b91a6-8ff1-4357-8ddf-4c54e38090a5
+[2026-06-13T15:15:55.393180] [INFO] Dispatching command payload to 'desktop' handler. Session: 8a134539-c009-436a-a8fe-cb4e9d8357de
+[2026-06-13T15:15:56.389764] [INFO] Dispatching command payload to 'media' handler. Session: 1e026d2c-1cbb-40a9-84c9-14a66a1620dc
+[2026-06-13T15:15:56.389780] [INFO] Media action successful: Press volume up key 5 times
+[2026-06-13T15:15:56.390703] [INFO] Dispatching command payload to 'desktop' handler. Session: 4ae18711-822f-4af9-ae53-608c2ee56aa7
+[2026-06-13T15:15:56.390975] [INFO] Dispatching command payload to 'navigation' handler. Session: 3f93b958-323b-4f75-95b0-00a9dc036026
+[2026-06-13T15:15:56.391056] [INFO] Move backward 5.0 units (dx=-5.00, dy=-0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:15:56.391603] [INFO] Dispatching command payload to 'media' handler. Session: 8a466935-f62a-42d5-80b0-18850430e107
+[2026-06-13T15:15:56.391614] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T15:15:56.392059] [INFO] Dispatching command payload to 'navigation' handler. Session: 3c8581c4-1f3c-4299-8889-ce8c8d418aa9
+[2026-06-13T15:15:56.392083] [INFO] Move forward 10.0 units (dx=10.00, dy=0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:15:56.392455] [INFO] Dispatching command payload to 'navigation' handler. Session: 86f037ad-f729-4b26-8bd0-122059c0cfc0
+[2026-06-13T15:15:56.392472] [INFO] Turn right by 90.0 degrees | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:15:56.393451] [INFO] Dispatching command payload to 'desktop' handler. Session: fdb5673d-12a8-42f6-a41f-bbe9a83deaa7
+[2026-06-13T15:15:56.395698] [INFO] Dispatching command payload to 'desktop' handler. Session: d8f7f6f0-1a14-4986-bb23-97f15d1faab0
+[2026-06-13T15:15:56.396186] [INFO] Dispatching command payload to 'desktop' handler. Session: 316aee82-83da-498a-947c-102c701a2ce7
+[2026-06-13T15:15:56.890360] [INFO] Dispatching command payload to 'desktop' handler. Session: 4859cbd7-c3b1-4237-b09c-b45178013092
+[2026-06-13T15:15:56.896025] [INFO] Dispatching command payload to 'media' handler. Session: 62062b91-5198-4e99-a91f-4e61192f519a
+[2026-06-13T15:15:56.896048] [INFO] Media action successful: Press volume up key 5 times
+[2026-06-13T15:15:56.896479] [INFO] Dispatching command payload to 'navigation' handler. Session: 9ab86e44-1431-4684-bb8b-71030b425e6d
+[2026-06-13T15:15:56.896507] [INFO] Move backward 5.0 units (dx=-5.00, dy=-0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:15:56.897367] [INFO] Dispatching command payload to 'desktop' handler. Session: 80c70720-b0f7-488d-8c9d-1a50c5e355a5
+[2026-06-13T15:15:57.378869] [INFO] Dispatching command payload to 'media' handler. Session: ad1e7b02-3c75-4f8e-ae72-525500b6c691
+[2026-06-13T15:15:57.378882] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T15:15:57.379347] [INFO] Dispatching command payload to 'navigation' handler. Session: a074c5ea-96b7-4d1f-a2aa-e4df974f2d3f
+[2026-06-13T15:15:57.379371] [INFO] Move forward 10.0 units (dx=10.00, dy=0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:15:57.379755] [INFO] Dispatching command payload to 'navigation' handler. Session: 33167679-b9f2-48b9-b5f0-4ef7ee2d7e4b
+[2026-06-13T15:15:57.379773] [INFO] Turn right by 90.0 degrees | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:15:57.380115] [INFO] Dispatching command payload to 'desktop' handler. Session: a17f84fb-6a09-4061-b417-fe3b2fbe87b0
+[2026-06-13T15:15:57.393962] [INFO] Dispatching command payload to 'desktop' handler. Session: 43b3fef3-bbf8-4b26-aa25-1cf7ee7c8130
+[2026-06-13T15:15:57.395282] [INFO] Dispatching command payload to 'desktop' handler. Session: 081c592c-bb14-4b9a-a0a5-4d2c20a0306c
+[2026-06-13T15:15:57.398534] [INFO] Dispatching command payload to 'desktop' handler. Session: 75418aad-8b93-42b1-9d70-0c8a77629051
+[2026-06-13T15:15:57.891275] [INFO] Dispatching command payload to 'media' handler. Session: d31f226c-4e8c-47b7-a3fc-b23dc9ced99f
+[2026-06-13T15:15:57.891287] [INFO] Media action successful: Press volume up key 5 times
+[2026-06-13T15:15:57.891911] [INFO] Dispatching command payload to 'navigation' handler. Session: 7cfb5ab2-6910-4240-83d9-53b44977cd7e
+[2026-06-13T15:15:57.891936] [INFO] Move backward 5.0 units (dx=-5.00, dy=-0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:15:57.892289] [INFO] Dispatching command payload to 'desktop' handler. Session: 994c6ec6-4219-4ef2-8147-acad6fc93cc1
+[2026-06-13T15:15:57.898046] [INFO] Dispatching command payload to 'media' handler. Session: e62b54cf-d64a-4e26-a691-0ce5e4668694
+[2026-06-13T15:15:57.898061] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T15:15:57.899188] [INFO] Dispatching command payload to 'navigation' handler. Session: 11ec6261-f3cf-4a40-a3f3-e7c20bb066c3
+[2026-06-13T15:15:57.899214] [INFO] Move forward 10.0 units (dx=10.00, dy=0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:15:57.899901] [INFO] Dispatching command payload to 'navigation' handler. Session: eb344ffa-895a-4778-8927-0f5d67cccca7
+[2026-06-13T15:15:57.899946] [INFO] Turn right by 90.0 degrees | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:15:57.900476] [INFO] Dispatching command payload to 'desktop' handler. Session: 754054cf-5017-4dc6-8458-4ea6882f14e5
+[2026-06-13T15:15:57.901566] [INFO] Dispatching command payload to 'desktop' handler. Session: 48298608-2652-4cc7-b3eb-a4fb1085c717
+[2026-06-13T15:15:58.381918] [INFO] Dispatching command payload to 'desktop' handler. Session: ad3aa85d-3bd6-4bfe-9124-50b7764da472
+[2026-06-13T15:15:58.393568] [INFO] Dispatching command payload to 'desktop' handler. Session: 9c8db633-64a8-420d-a879-e1db5f5ef2c7
+[2026-06-13T15:15:58.396040] [INFO] Dispatching command payload to 'media' handler. Session: 8ef74098-8f56-4ae8-b32c-dd1291b23496
+[2026-06-13T15:15:58.396065] [INFO] Media action successful: Press volume up key 5 times
+[2026-06-13T15:15:58.397462] [INFO] Dispatching command payload to 'navigation' handler. Session: ea80706b-cb19-4d46-8276-ccc3fb825780
+[2026-06-13T15:15:58.397508] [INFO] Move backward 5.0 units (dx=-5.00, dy=-0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:16:00.899425] [INFO] Dispatching command payload to 'media' handler. Session: a1ae2c78-83bd-4c1d-882e-1a87a12e02c7
+[2026-06-13T15:16:00.899439] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T15:16:01.903080] [INFO] Dispatching command payload to 'navigation' handler. Session: 4d4ea15c-b215-4624-80eb-a82f4f4efb9c
+[2026-06-13T15:16:01.903150] [INFO] Move forward 20.0 units (dx=20.00, dy=0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:16:02.907046] [INFO] Dispatching command payload to 'media' handler. Session: 281c77c9-3866-47d6-a7ae-e6e1f9b80914
+[2026-06-13T15:16:02.907061] [INFO] Media action successful: Press volume up key 5 times
+[2026-06-13T15:16:02.907498] [INFO] Dispatching command payload to 'navigation' handler. Session: a59e4638-0238-4ccb-a115-c780b40a1df3
+[2026-06-13T15:16:02.907522] [INFO] Turn left by 90.0 degrees | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:16:02.907940] [INFO] Dispatching command payload to 'media' handler. Session: 65c7fad6-e5a8-4351-8267-20a0bbba8279
+[2026-06-13T15:16:02.907952] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T15:18:33.336803] [INFO] Dispatching command payload to 'desktop' handler. Session: 8afde269-11ea-45ad-9363-1a9e4a560266
+[2026-06-13T15:18:33.337798] [INFO] Dispatching command payload to 'media' handler. Session: 5078c75e-c85e-4714-ab06-a9aa124f5d48
+[2026-06-13T15:18:33.337825] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T15:18:33.339065] [INFO] Dispatching command payload to 'navigation' handler. Session: 8e7ce111-49e2-4ee7-9fa6-88e60d43b708
+[2026-06-13T15:18:33.339122] [INFO] Move forward 10.0 units (dx=10.00, dy=0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:18:33.882222] [INFO] Dispatching command payload to 'media' handler. Session: c0cfdaca-18a0-4d3b-93f3-c67cdfccd88c
+[2026-06-13T15:18:33.882241] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T15:18:33.885797] [INFO] Dispatching command payload to 'desktop' handler. Session: 865cf035-0e8d-4e6d-8426-25d0e04ec2dd
+[2026-06-13T15:18:33.888858] [INFO] Dispatching command payload to 'navigation' handler. Session: f0cfd8b4-6537-4f1e-b2ac-ac728bfecfde
+[2026-06-13T15:18:33.888902] [INFO] Move forward 10.0 units (dx=10.00, dy=0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:18:33.889206] [INFO] Dispatching command payload to 'media' handler. Session: e1ff9a2d-5f2b-4229-9487-b52dea4b5062
+[2026-06-13T15:18:33.889220] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T15:18:33.895338] [INFO] Dispatching command payload to 'navigation' handler. Session: ab5dbeb0-0b2f-4713-82a5-e8c4a0c89cc3
+[2026-06-13T15:18:33.895504] [INFO] Turn right by 90.0 degrees | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:18:33.896255] [INFO] Dispatching command payload to 'desktop' handler. Session: 2347857e-1414-4693-bb56-1d989f76472e
+[2026-06-13T15:18:33.897576] [INFO] Dispatching command payload to 'desktop' handler. Session: 11274e45-41bb-4da9-9087-05670ae131ce
+[2026-06-13T15:18:33.900213] [INFO] Dispatching command payload to 'desktop' handler. Session: 1cb224a0-c379-464b-a2a2-d87b65db49bd
+[2026-06-13T15:18:33.901096] [INFO] Dispatching command payload to 'navigation' handler. Session: 049e9117-b2e1-4249-9a87-78c160d3777b
+[2026-06-13T15:18:33.901135] [INFO] Move backward 5.0 units (dx=-5.00, dy=-0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:18:33.901249] [INFO] Dispatching command payload to 'navigation' handler. Session: d79f0252-0130-48e4-8cec-246d3d86390a
+[2026-06-13T15:18:33.901285] [INFO] Turn right by 90.0 degrees | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:18:33.901383] [INFO] Dispatching command payload to 'desktop' handler. Session: 9649f8d5-966a-4997-b274-bc01acf38de3
+[2026-06-13T15:18:33.903038] [INFO] Dispatching command payload to 'navigation' handler. Session: 7e5ef458-19c9-4b4a-8e0f-7eb86b030207
+[2026-06-13T15:18:33.903074] [INFO] Move forward 10.0 units (dx=10.00, dy=0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:18:33.903266] [INFO] Dispatching command payload to 'desktop' handler. Session: f99783b4-e2ce-44c3-99cc-f957bd7453d8
+[2026-06-13T15:18:33.903615] [INFO] Dispatching command payload to 'media' handler. Session: 6b610259-5ccd-4e3c-806c-7fee41f91f17
+[2026-06-13T15:18:33.903632] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T15:18:33.904095] [INFO] Dispatching command payload to 'media' handler. Session: 64c452c4-2bee-47ae-8b40-63f6d85c4768
+[2026-06-13T15:18:33.904109] [INFO] Media action successful: Press volume up key 5 times
+[2026-06-13T15:18:33.904456] [INFO] Dispatching command payload to 'media' handler. Session: cc42ce66-85bd-466b-b136-1cc1d23c4a3b
+[2026-06-13T15:18:33.904469] [INFO] Media action successful: Press volume up key 5 times
+[2026-06-13T15:18:33.904750] [INFO] Dispatching command payload to 'desktop' handler. Session: 1fe8b15a-60eb-4b1e-a569-397193333f43
+[2026-06-13T15:18:33.905106] [INFO] Dispatching command payload to 'desktop' handler. Session: ecdbbad0-0592-42c8-932f-42292586c3c8
+[2026-06-13T15:18:33.905487] [INFO] Dispatching command payload to 'navigation' handler. Session: 12b0b5bf-4b44-4c4d-bade-87c95b059fec
+[2026-06-13T15:18:33.905517] [INFO] Move backward 5.0 units (dx=-5.00, dy=-0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:18:33.906256] [INFO] Dispatching command payload to 'desktop' handler. Session: 20142fc4-869c-4881-a2c5-7503c7b18116
+[2026-06-13T15:18:33.907674] [INFO] Dispatching command payload to 'desktop' handler. Session: 2d247d29-f58a-4a53-9281-26f339b21e5b
+[2026-06-13T15:18:33.908387] [INFO] Dispatching command payload to 'desktop' handler. Session: 23214db2-7c49-4c0f-89b6-7fd84f1ec453
+[2026-06-13T15:18:33.908833] [INFO] Dispatching command payload to 'navigation' handler. Session: 8dbd1b81-56eb-41ae-b5cd-2c859f6bfc14
+[2026-06-13T15:18:33.908877] [INFO] Turn right by 90.0 degrees | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:18:33.909201] [INFO] Dispatching command payload to 'desktop' handler. Session: de056b14-b695-4fda-b26d-c76a8e35074f
+[2026-06-13T15:18:33.909616] [INFO] Dispatching command payload to 'media' handler. Session: 5cf9768e-8f75-4061-9247-9e16ad6e26cb
+[2026-06-13T15:18:33.909630] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T15:18:33.909873] [INFO] Dispatching command payload to 'desktop' handler. Session: 707c8da7-9415-4c48-8209-a8c5f7872115
+[2026-06-13T15:18:33.910109] [INFO] Dispatching command payload to 'navigation' handler. Session: d29ca58c-bf0c-465b-b9b6-6cb38b8893c4
+[2026-06-13T15:18:33.910136] [INFO] Move forward 10.0 units (dx=10.00, dy=0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:18:33.910387] [INFO] Dispatching command payload to 'desktop' handler. Session: c8464680-4975-4b29-b047-d4101a40b3c6
+[2026-06-13T15:18:33.911071] [INFO] Dispatching command payload to 'media' handler. Session: f0a0af2e-b4d1-4b51-87a7-31770ee5ebdf
+[2026-06-13T15:18:33.911085] [INFO] Media action successful: Press volume up key 5 times
+[2026-06-13T15:18:33.911980] [INFO] Dispatching command payload to 'navigation' handler. Session: c21bbdc5-7358-4c54-aad7-e2c446508d03
+[2026-06-13T15:18:33.912036] [INFO] Move backward 5.0 units (dx=-5.00, dy=-0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:18:33.912479] [INFO] Dispatching command payload to 'desktop' handler. Session: f42c5cdf-ba98-4d82-b7fb-9f69ac0d53a5
+[2026-06-13T15:18:33.912740] [INFO] Dispatching command payload to 'navigation' handler. Session: cb6fea82-2bcb-44d1-994d-14a35dff2dff
+[2026-06-13T15:18:33.912759] [INFO] Move forward 10.0 units (dx=10.00, dy=0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:18:33.913299] [INFO] Dispatching command payload to 'media' handler. Session: 4e522e27-2b07-4a0e-9d11-d2ef1e5c6feb
+[2026-06-13T15:18:33.913307] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T15:18:33.913656] [INFO] Dispatching command payload to 'desktop' handler. Session: b360196a-5344-461b-a774-f57c96a09e46
+[2026-06-13T15:18:33.915031] [INFO] Dispatching command payload to 'navigation' handler. Session: 8939f673-ba5c-4113-a264-b05619ae0e72
+[2026-06-13T15:18:33.915084] [INFO] Turn right by 90.0 degrees | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:18:33.915457] [INFO] Dispatching command payload to 'desktop' handler. Session: 75a35d93-59dc-45e7-93c7-876e4258fdb9
+[2026-06-13T15:18:33.916116] [INFO] Dispatching command payload to 'navigation' handler. Session: 7aa96ff0-5fae-4b5d-8394-1eaf418d323a
+[2026-06-13T15:18:33.916144] [INFO] Move backward 5.0 units (dx=-5.00, dy=-0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:18:33.916807] [INFO] Dispatching command payload to 'navigation' handler. Session: e1953456-d7e0-408c-8715-01341d57d451
+[2026-06-13T15:18:33.916834] [INFO] Move forward 10.0 units (dx=10.00, dy=0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:18:33.917382] [INFO] Dispatching command payload to 'media' handler. Session: 2108c637-25fe-47ca-a01f-effea87fd0f0
+[2026-06-13T15:18:33.917396] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T15:18:33.917588] [INFO] Dispatching command payload to 'desktop' handler. Session: ada9b732-443d-47d0-b237-d5047a9ec61b
+[2026-06-13T15:18:33.918026] [INFO] Dispatching command payload to 'desktop' handler. Session: dfdeb367-0f99-4b09-957e-4cf30f05275e
+[2026-06-13T15:18:33.918368] [INFO] Dispatching command payload to 'desktop' handler. Session: b1f5f361-c3a1-4cad-94b4-35fccbde934a
+[2026-06-13T15:18:33.918502] [INFO] Dispatching command payload to 'media' handler. Session: 9fbb7a7c-f773-4f9c-b480-00dbc0bdd6ff
+[2026-06-13T15:18:33.918514] [INFO] Media action successful: Press volume up key 5 times
+[2026-06-13T15:18:33.918812] [INFO] Dispatching command payload to 'navigation' handler. Session: f5e39691-de92-464c-a720-01005cd8d6d5
+[2026-06-13T15:18:33.918844] [INFO] Turn right by 90.0 degrees | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:18:33.918943] [INFO] Dispatching command payload to 'desktop' handler. Session: 6df6d816-e82f-4e87-be88-e26de913f459
+[2026-06-13T15:18:33.919585] [INFO] Dispatching command payload to 'desktop' handler. Session: caa97989-afd8-43b4-8011-34cde1ed0a08
+[2026-06-13T15:18:33.920212] [INFO] Dispatching command payload to 'desktop' handler. Session: 7bdd8d34-a6a0-4745-beba-6d3c7a23595f
+[2026-06-13T15:18:33.921147] [INFO] Dispatching command payload to 'desktop' handler. Session: 367228df-cc9a-4a76-a6f9-d269fd72614c
+[2026-06-13T15:18:33.921546] [INFO] Dispatching command payload to 'desktop' handler. Session: 71e45421-a722-414a-b069-c9b3dd7a57d0
+[2026-06-13T15:18:33.921769] [INFO] Dispatching command payload to 'media' handler. Session: c3ed1ef6-b955-4507-b490-208a10910e34
+[2026-06-13T15:18:33.921789] [INFO] Media action successful: Press volume up key 5 times
+[2026-06-13T15:18:33.922377] [INFO] Dispatching command payload to 'navigation' handler. Session: 9e37eaef-9fce-4c02-b32a-0a61691303a5
+[2026-06-13T15:18:33.922416] [INFO] Move backward 5.0 units (dx=-5.00, dy=-0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:18:33.924052] [INFO] Dispatching command payload to 'media' handler. Session: fc7e8026-4426-42ab-8d15-8cdc3a7737e5
+[2026-06-13T15:18:33.924066] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T15:18:34.926254] [INFO] Dispatching command payload to 'navigation' handler. Session: 8b0a0acc-fcf8-4279-b5e2-5189f39a7c36
+[2026-06-13T15:18:34.926313] [INFO] Move forward 20.0 units (dx=20.00, dy=0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:18:35.930273] [INFO] Dispatching command payload to 'media' handler. Session: a7fee464-4f60-4d50-9712-7aacbbf0b07e
+[2026-06-13T15:18:35.930297] [INFO] Media action successful: Press volume up key 5 times
+[2026-06-13T15:18:35.931104] [INFO] Dispatching command payload to 'navigation' handler. Session: 520f1d7e-e776-466e-9db7-c9c72bdbdb3d
+[2026-06-13T15:18:35.931139] [INFO] Turn left by 90.0 degrees | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T15:18:35.931769] [INFO] Dispatching command payload to 'media' handler. Session: 80ffe524-d308-4a74-b190-15ed3d31a596
+[2026-06-13T15:18:35.931783] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T16:09:49.237940] [INFO] Dispatching command payload to 'desktop' handler. Session: 95f65b2b-2189-4016-9891-b0ffc32ec2d9
+[2026-06-13T16:09:49.238996] [INFO] Dispatching command payload to 'media' handler. Session: 0607e385-dc25-4f77-8f82-1a1f8e36cfaa
+[2026-06-13T16:09:49.239010] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T16:09:49.239373] [INFO] Dispatching command payload to 'navigation' handler. Session: 10bf74eb-acb3-4c1f-a95e-401612fef387
+[2026-06-13T16:09:49.239401] [INFO] Move forward 10.0 units (dx=10.00, dy=0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T16:09:49.742590] [INFO] Dispatching command payload to 'media' handler. Session: 5fd1429a-0fe2-468f-ab91-3520f45fe150
+[2026-06-13T16:09:49.742622] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T16:09:49.746414] [INFO] Dispatching command payload to 'desktop' handler. Session: 66c40b0c-0189-4bf0-b7c2-852876f30c7d
+[2026-06-13T16:09:49.756164] [INFO] Dispatching command payload to 'media' handler. Session: 3457e6c3-f14f-4b2c-ac28-15ff56be35d5
+[2026-06-13T16:09:49.756201] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T16:09:49.756621] [INFO] Dispatching command payload to 'desktop' handler. Session: 81e27dc2-05c9-4427-9ade-54f9a173bccb
+[2026-06-13T16:09:49.757572] [INFO] Dispatching command payload to 'navigation' handler. Session: b4705680-1830-4010-a322-30dce2c62dd0
+[2026-06-13T16:09:49.757644] [INFO] Move forward 10.0 units (dx=10.00, dy=0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T16:09:49.758566] [INFO] Dispatching command payload to 'navigation' handler. Session: 147c5d8d-6d31-4b85-be52-f3680449ef98
+[2026-06-13T16:09:49.758607] [INFO] Turn right by 90.0 degrees | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T16:09:49.759546] [INFO] Dispatching command payload to 'desktop' handler. Session: db9bbfd4-c68c-4d6a-8a01-c1d0aa31bab9
+[2026-06-13T16:09:49.759695] [INFO] Dispatching command payload to 'desktop' handler. Session: dfd56f9a-acaa-4198-8eb5-9bc6a62a9c93
+[2026-06-13T16:09:49.760450] [INFO] Dispatching command payload to 'desktop' handler. Session: 97fe7a49-f5c0-439d-9515-f797e7b4168e
+[2026-06-13T16:09:49.763158] [INFO] Dispatching command payload to 'media' handler. Session: 9b18ebf5-8d01-49ed-8a66-a7649d5362a0
+[2026-06-13T16:09:49.763182] [INFO] Media action successful: Press volume up key 5 times
+[2026-06-13T16:09:49.763450] [INFO] Dispatching command payload to 'desktop' handler. Session: 4c8ce515-a880-48ae-b894-680baf7dea0b
+[2026-06-13T16:09:49.765596] [INFO] Dispatching command payload to 'desktop' handler. Session: a301bbfd-5192-49df-bd5d-cdcd2692724c
+[2026-06-13T16:09:49.766173] [INFO] Dispatching command payload to 'media' handler. Session: 13fe04bd-e681-4ebb-9ea5-7be04aed5892
+[2026-06-13T16:09:49.766189] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T16:09:49.766369] [INFO] Dispatching command payload to 'desktop' handler. Session: c27f3eaf-0e3c-43b4-835a-cd8a860b79e2
+[2026-06-13T16:09:49.766630] [INFO] Dispatching command payload to 'navigation' handler. Session: 7ce2e3d8-9d0c-4427-bb8a-080902fc57f0
+[2026-06-13T16:09:49.766678] [INFO] Move backward 5.0 units (dx=-5.00, dy=-0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T16:09:49.767217] [INFO] Dispatching command payload to 'navigation' handler. Session: 6a7981c5-498d-49b3-9fc4-0ed80d124d35
+[2026-06-13T16:09:49.767269] [INFO] Turn right by 90.0 degrees | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T16:09:49.767409] [INFO] Dispatching command payload to 'desktop' handler. Session: 62572d08-58dd-4920-961c-a9936fd1aac7
+[2026-06-13T16:09:49.767776] [INFO] Dispatching command payload to 'navigation' handler. Session: 580d3b9d-1b4b-48e5-a125-ebe0a34e6851
+[2026-06-13T16:09:49.767814] [INFO] Move forward 10.0 units (dx=10.00, dy=0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T16:09:49.768380] [INFO] Dispatching command payload to 'media' handler. Session: ed0a40c2-19aa-4afe-8ac4-397291955c4d
+[2026-06-13T16:09:49.768396] [INFO] Media action successful: Press volume up key 5 times
+[2026-06-13T16:09:49.768579] [INFO] Dispatching command payload to 'navigation' handler. Session: 968ac43b-4aac-4993-9626-879c4c04d34d
+[2026-06-13T16:09:49.768633] [INFO] Move backward 5.0 units (dx=-5.00, dy=-0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T16:09:49.768921] [INFO] Dispatching command payload to 'desktop' handler. Session: 240f15fd-3e9f-4214-bb5f-80b121789db5
+[2026-06-13T16:09:49.771165] [INFO] Dispatching command payload to 'navigation' handler. Session: 9db29a95-4fdc-4f70-98e3-93800a9d3a3d
+[2026-06-13T16:09:49.771219] [INFO] Move forward 10.0 units (dx=10.00, dy=0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T16:09:49.771438] [INFO] Dispatching command payload to 'desktop' handler. Session: af575171-fe25-4e82-ad2d-e59977d153e0
+[2026-06-13T16:09:49.771666] [INFO] Dispatching command payload to 'desktop' handler. Session: 833b32a5-7d88-45b7-8689-d0204ad35239
+[2026-06-13T16:09:49.771849] [INFO] Dispatching command payload to 'desktop' handler. Session: 95064133-8028-47bb-ae2f-bc6624429dea
+[2026-06-13T16:09:49.772290] [INFO] Dispatching command payload to 'desktop' handler. Session: 7b553459-f7f6-48ad-ad6f-f2b737f25d9a
+[2026-06-13T16:09:49.772452] [INFO] Dispatching command payload to 'media' handler. Session: 2ab57f1c-a62f-4022-8911-c6837d090b79
+[2026-06-13T16:09:49.772465] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T16:09:49.772678] [INFO] Dispatching command payload to 'navigation' handler. Session: 34155844-8190-4cb5-9f75-ca620110b4f1
+[2026-06-13T16:09:49.772717] [INFO] Move backward 5.0 units (dx=-5.00, dy=-0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T16:09:49.772919] [INFO] Dispatching command payload to 'desktop' handler. Session: 2a45a8eb-f841-4622-9df3-592f322a003e
+[2026-06-13T16:09:49.773096] [INFO] Dispatching command payload to 'media' handler. Session: 571ec1aa-09bb-4082-bb07-53903933dacb
+[2026-06-13T16:09:49.773110] [INFO] Media action successful: Press volume up key 5 times
+[2026-06-13T16:09:49.774785] [INFO] Dispatching command payload to 'navigation' handler. Session: 3dedffdb-ff49-4daf-a6d0-45b0054f8581
+[2026-06-13T16:09:49.774836] [INFO] Turn right by 90.0 degrees | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T16:09:49.775563] [INFO] Dispatching command payload to 'navigation' handler. Session: 02f96233-858c-4e07-8a1e-35ab9de47b5a
+[2026-06-13T16:09:49.775601] [INFO] Move forward 10.0 units (dx=10.00, dy=0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T16:09:49.775704] [INFO] Dispatching command payload to 'desktop' handler. Session: 5b9d6bca-8d59-444d-a398-2cd3ba3ec2dc
+[2026-06-13T16:09:49.776044] [INFO] Dispatching command payload to 'media' handler. Session: de9805f2-e31a-437c-9277-4bc8c1f1f5a6
+[2026-06-13T16:09:49.776056] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T16:09:49.776176] [INFO] Dispatching command payload to 'navigation' handler. Session: 48a60a40-c66b-4472-a744-bb9344ad5e5c
+[2026-06-13T16:09:49.776207] [INFO] Turn right by 90.0 degrees | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T16:09:49.776342] [INFO] Dispatching command payload to 'media' handler. Session: 5dfc9981-02c2-43ed-80c1-69fd0fa02607
+[2026-06-13T16:09:49.776352] [INFO] Media action successful: Press volume up key 5 times
+[2026-06-13T16:09:49.777401] [INFO] Dispatching command payload to 'desktop' handler. Session: f0b03efe-a401-4db5-b3b0-72056fa3e8a6
+[2026-06-13T16:09:49.777610] [INFO] Dispatching command payload to 'desktop' handler. Session: 54696b64-ee07-433e-a1da-9de7603656d5
+[2026-06-13T16:09:49.778072] [INFO] Dispatching command payload to 'desktop' handler. Session: 01f1f62b-6e0a-4f08-9473-6780e588eece
+[2026-06-13T16:09:49.778218] [INFO] Dispatching command payload to 'desktop' handler. Session: 5bf3abee-0b31-4993-aa17-2e626d7b36a1
+[2026-06-13T16:09:49.780007] [INFO] Dispatching command payload to 'navigation' handler. Session: 2ef3223e-f9d2-478a-aadb-12e7902d2468
+[2026-06-13T16:09:49.780064] [INFO] Move backward 5.0 units (dx=-5.00, dy=-0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T16:09:49.780372] [INFO] Dispatching command payload to 'desktop' handler. Session: d41278ad-0998-4fb3-b2c8-0780f14549e7
+[2026-06-13T16:09:49.780997] [INFO] Dispatching command payload to 'navigation' handler. Session: e4c86f79-e2ac-482f-814a-f1bd20ede25f
+[2026-06-13T16:09:49.781023] [INFO] Turn right by 90.0 degrees | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T16:09:49.781207] [INFO] Dispatching command payload to 'media' handler. Session: 65641687-c209-4536-9029-f942a2f495af
+[2026-06-13T16:09:49.781221] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T16:09:49.781386] [INFO] Dispatching command payload to 'navigation' handler. Session: 1754270a-3120-4a01-8af3-f912646f49fd
+[2026-06-13T16:09:49.781406] [INFO] Move forward 10.0 units (dx=10.00, dy=0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T16:09:49.781775] [INFO] Dispatching command payload to 'desktop' handler. Session: addf6d10-e177-42e1-8d9b-3ea79119506d
+[2026-06-13T16:09:49.781962] [INFO] Dispatching command payload to 'desktop' handler. Session: 05dbf1f8-a72a-49db-bd45-2a307c64c734
+[2026-06-13T16:09:49.782050] [INFO] Dispatching command payload to 'desktop' handler. Session: 3db906cb-d589-4930-bb30-f963e272e1c5
+[2026-06-13T16:09:49.782337] [INFO] Dispatching command payload to 'desktop' handler. Session: 46504b4d-90b1-484b-b710-7a6fc33ad7e9
+[2026-06-13T16:09:49.782565] [INFO] Dispatching command payload to 'media' handler. Session: 2e9f9dad-c3a4-48bf-b1ee-a0f78fc07559
+[2026-06-13T16:09:49.782582] [INFO] Media action successful: Press volume up key 5 times
+[2026-06-13T16:09:49.782953] [INFO] Dispatching command payload to 'navigation' handler. Session: db02807c-296b-4550-b44b-07707836dcdf
+[2026-06-13T16:09:49.782979] [INFO] Move backward 5.0 units (dx=-5.00, dy=-0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T16:09:49.785101] [INFO] Dispatching command payload to 'media' handler. Session: 5d726475-a8f2-4c1c-b7dd-30a1fc8b311b
+[2026-06-13T16:09:49.785122] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T16:09:50.786501] [INFO] Dispatching command payload to 'navigation' handler. Session: 7b847c8e-3b68-47f5-b3ad-ad703cde224d
+[2026-06-13T16:09:50.786542] [INFO] Move forward 20.0 units (dx=20.00, dy=0.00) | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T16:09:51.789665] [INFO] Dispatching command payload to 'media' handler. Session: 06f26b3e-44bb-4e0f-8c8b-a6f8a63f498b
+[2026-06-13T16:09:51.789686] [INFO] Media action successful: Press volume up key 5 times
+[2026-06-13T16:09:51.790312] [INFO] Dispatching command payload to 'navigation' handler. Session: 069f7d79-9c6f-4473-bb92-b80faa70a317
+[2026-06-13T16:09:51.790348] [INFO] Turn left by 90.0 degrees | New position: (0.00, 0.00), Heading: 0.0°
+[2026-06-13T16:09:51.790902] [INFO] Dispatching command payload to 'media' handler. Session: 8b46a242-e7de-4903-bff5-dc19bf7fa6c7
+[2026-06-13T16:09:51.790917] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T16:10:08.448835] [INFO] Dispatching command payload to 'media' handler. Session: ef1a0314-b0d4-406c-a4b2-0903f0b9a9cd
+[2026-06-13T16:10:08.448856] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T16:22:48.257068] [INFO] Dispatching command payload to 'media' handler. Session: 533222e0-05d4-4ab3-b1d2-16925625ce43
+[2026-06-13T16:22:48.358903] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T16:22:48.359962] [INFO] Dispatching command payload to 'desktop' handler. Session: 4f2ae532-bc55-4e21-b501-dc2d8c162db6
+[2026-06-13T16:22:58.454084] [INFO] Dispatching command payload to 'media' handler. Session: 6bd707b4-de33-4e36-a6ec-f8cfc573e389
+[2026-06-13T16:22:58.556112] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T16:22:58.557602] [INFO] Dispatching command payload to 'navigation' handler. Session: c728022f-fe29-48d1-97c7-5d2a3bc565b1
+[2026-06-13T16:22:58.557654] [INFO] Move forward 10.0 units (dx=10.00, dy=0.00) | New position: (10.00, 0.00), Heading: 0.0°
+[2026-06-13T16:22:58.558071] [INFO] Dispatching command payload to 'navigation' handler. Session: cfab284f-63a7-40be-b6e8-d5bb4bfd93c9
+[2026-06-13T16:22:58.558092] [INFO] Turn left by 45.0 degrees | New position: (10.00, 0.00), Heading: 45.0°
+[2026-06-13T16:22:58.558441] [INFO] Dispatching command payload to 'media' handler. Session: a55212fe-8531-4f1d-90a7-4e4bfc359817
+[2026-06-13T16:22:58.659844] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T16:22:58.661018] [INFO] Dispatching command payload to 'navigation' handler. Session: f6fae5c9-e0e5-4c13-a0fe-39a982f2b9ba
+[2026-06-13T16:22:58.661060] [INFO] Turn right by 45.0 degrees | New position: (10.00, 0.00), Heading: 0.0°
+[2026-06-13T16:22:58.661914] [INFO] Dispatching command payload to 'media' handler. Session: 3e105d29-2288-4961-b8d0-4e0712ca524f
+[2026-06-13T16:22:58.763906] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T16:22:58.765838] [INFO] Dispatching command payload to 'navigation' handler. Session: 6076c564-a420-4c18-830d-ccfc29ddf8d1
+[2026-06-13T16:22:58.765905] [INFO] Move forward 10.0 units (dx=10.00, dy=0.00) | New position: (20.00, 0.00), Heading: 0.0°
+[2026-06-13T16:22:58.766936] [INFO] Dispatching command payload to 'media' handler. Session: e6380a08-70ef-4496-9118-dfe4772bbe94
+[2026-06-13T16:22:58.868260] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T16:22:58.869118] [INFO] Dispatching command payload to 'desktop' handler. Session: 00aed903-96d0-4b73-9418-3b0c04c9b2e9
+[2026-06-13T16:23:06.841448] [INFO] Dispatching command payload to 'media' handler. Session: c90f8855-3661-411d-abc1-938cae6ba968
+[2026-06-13T16:23:06.943580] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T16:23:06.945913] [INFO] Dispatching command payload to 'desktop' handler. Session: d1476013-7d9c-4a0a-8f2b-c1622445d562
+[2026-06-13T16:23:50.171891] [INFO] Dispatching command payload to 'media' handler. Session: 1ff0688d-adc2-4a43-b803-d8598be1671d
+[2026-06-13T16:23:50.273791] [INFO] Media action successful: Press play/pause media key
+[2026-06-13T16:23:50.276954] [INFO] Dispatching command payload to 'desktop' handler. Session: 438914f8-87c6-44cc-a785-b5a9793e109c
+[2026-06-13T16:25:12.244544] [INFO] Dispatching command payload to 'media' handler. Session: 7494ca66-0ac6-459f-b590-96809439343e
+[2026-06-13T16:25:12.349225] [INFO] Media action successful: Press play/pause media key

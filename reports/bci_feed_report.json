@@ -1,0 +1,377 @@
+{
+    "timestamp": "2026-06-13T16:25:12.351486",
+    "source_file": "C:\\Users\\mohan siddardha\\OneDrive\\Desktop\\New folder\\data\\all_bci_commands_128hz.json",
+    "simulation": false,
+    "summary": {
+        "total": 34,
+        "counts": {
+            "routed": 25,
+            "success": 16,
+            "failed": 0,
+            "non_actionable": 9,
+            "low_confidence": 0,
+            "skipped": 0,
+            "cooldown": 9
+        },
+        "avg_latency_ms": 5763.68,
+        "total_duration_ms": 144094.27
+    },
+    "signal_results": [
+        {
+            "bci_command": "Neutral",
+            "timestamp": 0.0,
+            "confidence": 0.954,
+            "action": "Neutral hold",
+            "domain": "media",
+            "routed_text": "pause",
+            "status": "SUCCESS",
+            "reason": "",
+            "latency_ms": 103.47530012950301
+        },
+        {
+            "bci_command": "Push",
+            "timestamp": 2.0,
+            "confidence": 0.774,
+            "action": "Push forward",
+            "status": "NON-ACTIONABLE",
+            "reason": "Is_Actionable=false in BCI data",
+            "latency_ms": 0.0
+        },
+        {
+            "bci_command": "Neutral",
+            "timestamp": 7.0,
+            "confidence": 0.963,
+            "action": "Neutral hold",
+            "domain": "media",
+            "routed_text": "pause",
+            "status": "COOLDOWN",
+            "reason": "",
+            "latency_ms": 0.03060000017285347
+        },
+        {
+            "bci_command": "Drop",
+            "timestamp": 9.0,
+            "confidence": 0.807,
+            "action": "Drop \u2192 open notepad",
+            "status": "NON-ACTIONABLE",
+            "reason": "Is_Actionable=false in BCI data",
+            "latency_ms": 0.0
+        },
+        {
+            "bci_command": "Neutral",
+            "timestamp": 14.0,
+            "confidence": 0.971,
+            "action": "Neutral hold",
+            "domain": "media",
+            "routed_text": "pause",
+            "status": "COOLDOWN",
+            "reason": "",
+            "latency_ms": 0.01569977030158043
+        },
+        {
+            "bci_command": "Drop",
+            "timestamp": 16.0,
+            "confidence": 0.888,
+            "action": "Drop \u2192 open calculator",
+            "domain": "desktop",
+            "routed_text": "open calculator",
+            "status": "SUCCESS",
+            "reason": "",
+            "latency_ms": 10093.791099730879
+        },
+        {
+            "bci_command": "Neutral",
+            "timestamp": 21.0,
+            "confidence": 0.992,
+            "action": "Neutral hold",
+            "domain": "media",
+            "routed_text": "pause",
+            "status": "SUCCESS",
+            "reason": "",
+            "latency_ms": 103.12910005450249
+        },
+        {
+            "bci_command": "Push",
+            "timestamp": 23.0,
+            "confidence": 0.836,
+            "action": "Push forward",
+            "status": "NON-ACTIONABLE",
+            "reason": "Is_Actionable=false in BCI data",
+            "latency_ms": 0.0
+        },
+        {
+            "bci_command": "Neutral",
+            "timestamp": 28.0,
+            "confidence": 0.957,
+            "action": "Neutral hold",
+            "domain": "media",
+            "routed_text": "pause",
+            "status": "COOLDOWN",
+            "reason": "",
+            "latency_ms": 0.03319978713989258
+        },
+        {
+            "bci_command": "Lift",
+            "timestamp": 30.0,
+            "confidence": 0.843,
+            "action": "Lift \u2192 open calculator",
+            "status": "NON-ACTIONABLE",
+            "reason": "Is_Actionable=false in BCI data",
+            "latency_ms": 0.0
+        },
+        {
+            "bci_command": "Neutral",
+            "timestamp": 35.0,
+            "confidence": 0.964,
+            "action": "Neutral hold",
+            "domain": "media",
+            "routed_text": "pause",
+            "status": "COOLDOWN",
+            "reason": "",
+            "latency_ms": 0.02310005947947502
+        },
+        {
+            "bci_command": "Push",
+            "timestamp": 37.0,
+            "confidence": 0.951,
+            "action": "Push forward",
+            "domain": "navigation",
+            "routed_text": "move forward 10",
+            "status": "SUCCESS",
+            "reason": "",
+            "latency_ms": 1.22410012409091
+        },
+        {
+            "bci_command": "Left",
+            "timestamp": 44.0,
+            "confidence": 0.981,
+            "action": "Turn left",
+            "domain": "navigation",
+            "routed_text": "turn left 45",
+            "status": "SUCCESS",
+            "reason": "",
+            "latency_ms": 0.40709972381591797
+        },
+        {
+            "bci_command": "Neutral",
+            "timestamp": 49.0,
+            "confidence": 0.959,
+            "action": "Neutral hold",
+            "domain": "media",
+            "routed_text": "pause",
+            "status": "SUCCESS",
+            "reason": "",
+            "latency_ms": 101.83029994368553
+        },
+        {
+            "bci_command": "Right",
+            "timestamp": 51.0,
+            "confidence": 0.982,
+            "action": "Turn right",
+            "domain": "navigation",
+            "routed_text": "turn right 45",
+            "status": "SUCCESS",
+            "reason": "",
+            "latency_ms": 1.052199862897396
+        },
+        {
+            "bci_command": "Neutral",
+            "timestamp": 56.0,
+            "confidence": 0.95,
+            "action": "Neutral hold",
+            "domain": "media",
+            "routed_text": "pause",
+            "status": "SUCCESS",
+            "reason": "",
+            "latency_ms": 102.91429981589317
+        },
+        {
+            "bci_command": "Lift",
+            "timestamp": 58.0,
+            "confidence": 0.789,
+            "action": "Lift \u2192 open calendar",
+            "status": "NON-ACTIONABLE",
+            "reason": "Is_Actionable=false in BCI data",
+            "latency_ms": 0.0
+        },
+        {
+            "bci_command": "Neutral",
+            "timestamp": 63.0,
+            "confidence": 0.977,
+            "action": "Neutral hold",
+            "domain": "media",
+            "routed_text": "pause",
+            "status": "COOLDOWN",
+            "reason": "",
+            "latency_ms": 0.04319986328482628
+        },
+        {
+            "bci_command": "Push",
+            "timestamp": 65.0,
+            "confidence": 0.971,
+            "action": "Push forward",
+            "domain": "navigation",
+            "routed_text": "move forward 10",
+            "status": "SUCCESS",
+            "reason": "",
+            "latency_ms": 1.7143003642559052
+        },
+        {
+            "bci_command": "Neutral",
+            "timestamp": 70.0,
+            "confidence": 0.964,
+            "action": "Neutral hold",
+            "domain": "media",
+            "routed_text": "pause",
+            "status": "SUCCESS",
+            "reason": "",
+            "latency_ms": 102.36359992995858
+        },
+        {
+            "bci_command": "Drop",
+            "timestamp": 72.0,
+            "confidence": 0.881,
+            "action": "Drop \u2192 open explorer",
+            "domain": "desktop",
+            "routed_text": "open explorer",
+            "status": "SUCCESS",
+            "reason": "",
+            "latency_ms": 7970.907100010663
+        },
+        {
+            "bci_command": "Neutral",
+            "timestamp": 77.0,
+            "confidence": 0.967,
+            "action": "Neutral hold",
+            "domain": "media",
+            "routed_text": "pause",
+            "status": "SUCCESS",
+            "reason": "",
+            "latency_ms": 104.16989959776402
+        },
+        {
+            "bci_command": "Pull",
+            "timestamp": 79.0,
+            "confidence": 0.81,
+            "action": "Pull backward",
+            "status": "NON-ACTIONABLE",
+            "reason": "Is_Actionable=false in BCI data",
+            "latency_ms": 0.0
+        },
+        {
+            "bci_command": "Neutral",
+            "timestamp": 84.0,
+            "confidence": 0.961,
+            "action": "Neutral hold",
+            "domain": "media",
+            "routed_text": "pause",
+            "status": "COOLDOWN",
+            "reason": "",
+            "latency_ms": 0.04409998655319214
+        },
+        {
+            "bci_command": "Drop",
+            "timestamp": 86.0,
+            "confidence": 0.885,
+            "action": "Drop \u2192 open chrome",
+            "domain": "desktop",
+            "routed_text": "open chrome",
+            "status": "SUCCESS",
+            "reason": "",
+            "latency_ms": 43226.59000009298
+        },
+        {
+            "bci_command": "Neutral",
+            "timestamp": 91.0,
+            "confidence": 0.957,
+            "action": "Neutral hold",
+            "domain": "media",
+            "routed_text": "pause",
+            "status": "SUCCESS",
+            "reason": "",
+            "latency_ms": 103.59749989584088
+        },
+        {
+            "bci_command": "Right",
+            "timestamp": 93.0,
+            "confidence": 0.845,
+            "action": "Turn right",
+            "status": "NON-ACTIONABLE",
+            "reason": "Is_Actionable=false in BCI data",
+            "latency_ms": 0.0
+        },
+        {
+            "bci_command": "Neutral",
+            "timestamp": 98.0,
+            "confidence": 0.955,
+            "action": "Neutral hold",
+            "domain": "media",
+            "routed_text": "pause",
+            "status": "COOLDOWN",
+            "reason": "",
+            "latency_ms": 0.11539971455931664
+        },
+        {
+            "bci_command": "Drop",
+            "timestamp": 100.0,
+            "confidence": 0.891,
+            "action": "Drop \u2192 open youtube",
+            "domain": "desktop",
+            "routed_text": "open youtube",
+            "status": "SUCCESS",
+            "reason": "",
+            "latency_ms": 81966.80389996618
+        },
+        {
+            "bci_command": "Neutral",
+            "timestamp": 105.0,
+            "confidence": 0.992,
+            "action": "Neutral hold",
+            "domain": "media",
+            "routed_text": "pause",
+            "status": "SUCCESS",
+            "reason": "",
+            "latency_ms": 107.70680010318756
+        },
+        {
+            "bci_command": "Push",
+            "timestamp": 107.0,
+            "confidence": 0.834,
+            "action": "Push forward",
+            "status": "NON-ACTIONABLE",
+            "reason": "Is_Actionable=false in BCI data",
+            "latency_ms": 0.0
+        },
+        {
+            "bci_command": "Neutral",
+            "timestamp": 112.0,
+            "confidence": 0.972,
+            "action": "Neutral hold",
+            "domain": "media",
+            "routed_text": "pause",
+            "status": "COOLDOWN",
+            "reason": "",
+            "latency_ms": 0.053399708122015
+        },
+        {
+            "bci_command": "Right",
+            "timestamp": 114.0,
+            "confidence": 0.821,
+            "action": "Turn right",
+            "status": "NON-ACTIONABLE",
+            "reason": "Is_Actionable=false in BCI data",
+            "latency_ms": 0.0
+        },
+        {
+            "bci_command": "Neutral",
+            "timestamp": 119.0,
+            "confidence": 0.988,
+            "action": "Neutral hold",
+            "domain": "media",
+            "routed_text": "pause",
+            "status": "COOLDOWN",
+            "reason": "",
+            "latency_ms": 0.04009995609521866
+        }
+    ]
+}
